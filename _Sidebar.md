@@ -1,3 +1,3 @@
-Home /n
-User Docs /n
-[Dev Docs](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Development-Documentation-Megathread)
+# Home
+# User Docs
+# [Dev Docs](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Development-Documentation-Megathread)
