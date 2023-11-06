@@ -1,3 +1,4 @@
+[Node structure](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Scene-map_system-node-structure)
 # Scene map_system
 
 # Variables
