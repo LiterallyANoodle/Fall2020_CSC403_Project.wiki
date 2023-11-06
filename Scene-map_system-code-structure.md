@@ -11,7 +11,7 @@
  - var enemy_array : array
    - enemy array to keep track of enemy instances for runtime changes
 
-### Variables used exclusively in below methods
+### Variables used exclusively in methods below
  - var enemy_spawn_location : position
    - spawn location of enemies, stored in individual map files with a marker2D node
  - var starting_map : str
