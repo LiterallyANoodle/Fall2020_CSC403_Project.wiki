@@ -4,7 +4,7 @@ Once the game has successfully started up, you will start at the main menu
 - Use the arrow keys to navigate this menu and enter to select.
 - The start game button starts the game.
 - The options button opens a new tab of available configuration and game options
-  - Go here for options documentation
+  - Go  for options documentation
 - The exit button stops the game and closes the window
 
 # Gameplay
