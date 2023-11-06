@@ -7,6 +7,7 @@ Once the game has successfully started up, you will start at the main menu
   - Go here for options documentation
 - The exit button stops the game and closes the window
 
+# Gameplay
 - After you have loaded into the game, you will see your player character and enemies on the map.
   - Use the arrow keys or wasd to move your character, and your mouse to aim and shoot.
     - Left click to shoot in the direction you are aiming.
