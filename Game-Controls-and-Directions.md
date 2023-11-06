@@ -1,15 +1,16 @@
-# Once the game has successfully started up, you will start at the main menu
+Once the game has successfully started up, you will start at the main menu
 
-## Use the arrow keys to navigate this menu and enter to select.
-## The start game button starts the game.
-## The options button opens a new tab of available configuration and game options
-### Go here for options documentation
-## The exit button stops the game and closes the window
+# Menu
+- Use the arrow keys to navigate this menu and enter to select.
+- The start game button starts the game.
+- The options button opens a new tab of available configuration and game options
+  - Go here for options documentation
+- The exit button stops the game and closes the window
 
-# After you have loaded into the game, you will see your player character and enemies on the map.
-## Use the arrow keys or wasd to move your character, and your mouse to aim and shoot.
-### Left click to shoot in the direction you are aiming.
-## The enemies will move around the map, and will do damage to your player if a bullet hits you.
-## You can do the same to do damage to the enemies. Aim and shoot at an enemy, and once the health bar is empty, the enemy will be defeated.
-# Once all enemies in a level are defeated, you can move to the next room by moving to the now open door at the top of the map.
-## Later levels will have increasing amounts of enemies, obstacles on the map, and even a boss battle.
+- After you have loaded into the game, you will see your player character and enemies on the map.
+  - Use the arrow keys or wasd to move your character, and your mouse to aim and shoot.
+    - Left click to shoot in the direction you are aiming.
+  - The enemies will move around the map, and will do damage to your player if a bullet hits you.
+  - You can do the same to do damage to the enemies. Aim and shoot at an enemy, and once the health bar is empty, the enemy will be defeated.
+- Once all enemies in a level are defeated, you can move to the next room by moving to the now open door at the top of the map.
+  - Later levels will have increasing amounts of enemies, obstacles on the map, and even a boss battle.
