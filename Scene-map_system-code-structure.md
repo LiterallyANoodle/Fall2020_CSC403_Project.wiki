@@ -1,7 +1,7 @@
 [Node structure](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Scene-map_system-node-structure)
 # Scene map_system
 
-# Variables
+## Variables
  - var current_map : str
    - class variable storing the name of the current map
  - var available_maps : dictionary
