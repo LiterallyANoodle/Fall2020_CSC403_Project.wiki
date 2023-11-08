@@ -10,6 +10,8 @@
    - count of number of alive enemies
  - var enemy_array : array
    - enemy array to keep track of enemy instances for runtime changes
+ - var player_dead : bool
+   - boolean to keep track of if the player had died or not
 
 ### Variables used exclusively in methods below
  - var enemy_spawn_location : position
@@ -53,6 +55,8 @@
    - enemy array to keep track of enemy instances for runtime changes
    - enemy instances can be referenced for despawn
    - every enemy has a unique id, simply by using the id as an index in the array, an enemy can be referenced
+ - var player_dead : bool
+   - boolean to keep track of if the player had died or not
  - var main : tree
    - variable storing the scene tree and child nodes
    - this variable can be used to reference other nodes and scenes in the tree
