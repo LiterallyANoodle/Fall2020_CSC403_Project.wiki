@@ -22,4 +22,5 @@ Once the game has successfully started up, you will start at the main menu
 # Pause menu
 - In the pause menu, the user can go back to the game by pressing the "Resume game" button or pressing the 'esc' key.
 - The "Main Menu" button navigates the user back to the starting menu.
+- The "Save" button saves the current map(since the load function doesn't work we can't load the saved map from the main menu).
 - The "Quit" button allows the user to exit the game application.
