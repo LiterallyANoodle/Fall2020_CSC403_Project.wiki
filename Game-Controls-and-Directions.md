@@ -15,3 +15,9 @@ Once the game has successfully started up, you will start at the main menu
   - You can do the same to do damage to the enemies. Aim and shoot at an enemy, and once the health bar is empty, the enemy will be defeated.
 - Once all enemies in a level are defeated, you can move to the next room by moving to the now open door at the top of the map.
   - Later levels will have increasing amounts of enemies, obstacles on the map, and even a boss battle.
+- You can press the 'esc' key to pause the game at any moment.
+
+# Pause menu
+- In the pause menu, the user can go back to the game by pressing the "Resume game" button.
+- The "Main Menu" button navigates the user back to the starting menu.
+- The "Quit" button allows the user to exit the game application.
