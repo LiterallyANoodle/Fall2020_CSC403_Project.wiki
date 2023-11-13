@@ -6,3 +6,4 @@ Development documentation including methods, code, etc...
 - [Main Menu](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Main-Menu)
 - [Pause Menu](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Pause-Menu)
 - [Player](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Scene-player)
+- [PlayerGun](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Scene-PlayerGun)
