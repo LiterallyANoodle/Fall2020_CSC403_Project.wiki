@@ -5,3 +5,4 @@ Development documentation including methods, code, etc...
 - scene [room](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Scene-room-(abstraction))
 - [Main Menu](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Main-Menu)
 - [Pause Menu](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Pause-Menu)
+- [Player](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Scene-player)
