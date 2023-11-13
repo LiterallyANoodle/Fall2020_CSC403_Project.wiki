@@ -16,7 +16,8 @@ Once the game has successfully started up, you will start at the main menu
 - Once all enemies in a level are defeated, you can move to the next room by moving to the now open door at the top of the map.
   - Later levels will have increasing amounts of enemies, obstacles on the map, and even a boss battle.
 - You can press the 'esc' key to pause the game at any moment.
-- There is a NPC with whom a dialogue can be held. Press 'Enter' or 'spacebar' to initiate dialogue. After that use mouse pointer to choose between the dialogues.
+- There is a NPC with whom a dialogues can be held. Press 'Enter' or 'spacebar' to initiate dialogue. After that use mouse pointer to choose between the dialogues.
+- Dialogue can also be held with boss. Go near the boss and do the same thing you did with the NPC.
 
 # Pause menu
 - In the pause menu, the user can go back to the game by pressing the "Resume game" button or pressing the 'esc' key.
