@@ -18,6 +18,6 @@ Once the game has successfully started up, you will start at the main menu
 - You can press the 'esc' key to pause the game at any moment.
 
 # Pause menu
-- In the pause menu, the user can go back to the game by pressing the "Resume game" button.
+- In the pause menu, the user can go back to the game by pressing the "Resume game" button or pressing the 'esc' key.
 - The "Main Menu" button navigates the user back to the starting menu.
 - The "Quit" button allows the user to exit the game application.
