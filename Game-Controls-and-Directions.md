@@ -5,6 +5,7 @@ Once the game has successfully started up, you will start at the main menu
 - The start game button starts the game.
 - The options button opens a new tab of available configuration and game options
   - Go [here](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/wiki/Options-and-Configurations) for options documentation
+- The load button opens a new tab to load the last save (the save function doesn't work so it just opens the first level) and start a new game
 - The exit button stops the game and closes the window
 
 # Gameplay
