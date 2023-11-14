@@ -45,4 +45,6 @@
 
  - func _on_player_hitbox_body_exited(body) -> null:
    - Checks if an npc is in range. 
+- DialogueManager.show_example_dialogue_balloon(load("res://main.dialogue"), "first") is used to call the dialogue scene, as it imports the library from the asset
+
 
