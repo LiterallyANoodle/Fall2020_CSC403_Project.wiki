@@ -1,6 +1,7 @@
 Download the game from the [release page](https://github.com/LiterallyANoodle/Fall2020_CSC403_Project/releases/tag/v1.0)
-The Game.exe file and Game.pck file must be in the same directory.
-Run Game.exe.
+ - The Game.exe file and Game.pck file must be in the same directory.
+ - the data zip file must be unzipped and in the same directory as the .exe and .pck
+ - Run Game.exe.
 
 Once the game has successfully started up, you will start at the main menu
 
